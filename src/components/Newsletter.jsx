@@ -25,13 +25,13 @@ const Newsletter = () => {
             />
             <button
               type='submit'
-              className='bg-[##00df9a] text-white rounded-md font-medium w-[200px] sm:ml-4 mt-4 sm:mt-0 px-6 py-3 bg-green-700 transition'
+              className='bg-[#00df9a] text-white rounded-md font-medium w-[200px] sm:ml-4 mt-4 sm:mt-0 px-6 py-3 bg-green-700 transition'
             >
               Subscribe
             </button>
           </form>
           <p className='text-xs text-gray-500 mt-2'>
-            No spam. Unsubscribe anytime. <span className='underline text-[##00df9a] cursor-pointer'>Privacy Policy</span>
+            No spam. Unsubscribe anytime. <span className='underline text-[#00df9a] cursor-pointer'>Privacy Policy</span>
           </p>
         </div>
       </div>

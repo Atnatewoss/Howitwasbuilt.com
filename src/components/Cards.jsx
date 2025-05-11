@@ -12,7 +12,7 @@ const Cards = () => {
         <div className='w-full shadow-lg flex flex-col items-center p-6 rounded-2xl border hover:scale-[1.03] transition duration-300'>
           <img className='w-20 mx-auto -mt-12 bg-white rounded-full' src={Single} alt='Starter Plan' />
           <h2 className='text-2xl font-bold text-center mt-6'>Starter</h2>
-          <p className='text-center text-3xl font-bold mt-2'>$0 <span className='text-base font-normal'>/mo</span></p>
+          <p className='text-center text-3xl font-bold mt-2'>0Br <span className='text-base font-normal'>/mo</span></p>
           <div className='text-center font-medium mt-4 space-y-2 text-gray-700'>
             <p>✅ 3 Project Breakdowns</p>
             <p>✅ Code Walkthroughs</p>
@@ -27,7 +27,7 @@ const Cards = () => {
         <div className='w-full shadow-xl bg-[#f9f9f9] flex flex-col items-center p-6 rounded-2xl border-2 border-[#00df9a] hover:scale-[1.05] transition duration-300'>
           <img className='w-20 mx-auto -mt-12 bg-transparent rounded-full' src={Double} alt='Builder Plan' />
           <h2 className='text-2xl font-bold text-center mt-6 text-black'>Builder</h2>
-          <p className='text-center text-3xl font-bold mt-2 text-black'>$9 <span className='text-base font-normal'>/mo</span></p>
+          <p className='text-center text-3xl font-bold mt-2 text-black'>1350Br <span className='text-base font-normal'>/mo</span></p>
           <div className='text-center font-medium mt-4 space-y-2 text-gray-800'>
             <p>✅ Unlimited Project Breakdowns</p>
             <p>✅ Downloadable Code & Assets</p>
@@ -42,7 +42,7 @@ const Cards = () => {
         <div className='w-full shadow-lg flex flex-col items-center p-6 rounded-2xl border hover:scale-[1.03] transition duration-300'>
           <img className='w-20 mx-auto -mt-12 bg-white rounded-full' src={Triple} alt='Pro Plan' />
           <h2 className='text-2xl font-bold text-center mt-6'>Pro</h2>
-          <p className='text-center text-3xl font-bold mt-2'>$19 <span className='text-base font-normal'>/mo</span></p>
+          <p className='text-center text-3xl font-bold mt-2'>2880Br <span className='text-base font-normal'>/mo</span></p>
           <div className='text-center font-medium mt-4 space-y-2 text-gray-700'>
             <p>✅ Everything in Builder</p>
             <p>✅ 1-on-1 Feedback Sessions</p>
